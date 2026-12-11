@@ -10,3 +10,9 @@ Docker containers
 
 <img width="1431" height="898" alt="image" src="https://github.com/user-attachments/assets/4db570d4-db74-4c32-802b-d29eba4050e6" />
 <img width="1414" height="756" alt="image" src="https://github.com/user-attachments/assets/3bbdf390-ab84-403d-ab06-269e2fed0b73" />
+
+• Why does the workflow run Maven before building the Docker image? 
+it builds jar that gets copied into the image
+• Why can the deployment repository run the application without source code? 
+compose files pulls the built images from the GHCR, the code is inside the images
+• Why does Order use catalog rather than localhost? 
